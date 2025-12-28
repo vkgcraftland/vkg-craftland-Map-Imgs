@@ -1,0 +1,39 @@
+[
+  {
+    "name": "VKG NeXTerra",
+    "image": "https://dl.dir.freefiremobile.com/common/web_event/ugcshare/images/map_base6.png",
+    "servers": [
+      {
+        "region": "🇮🇳 Indian server",
+        "type": "ind",
+        "code": "#FREEFIRE0BD869D5F69314210A1CBACE2EF8EBD21920"
+      },
+      {
+        "region": "🌏 Other server 1",
+        "type": "other",
+        "code": "#FREEFIRE4D171F4028E3FEA544FEBDCE9DA8DDD19423"
+      },
+      {
+        "region": "🌏 Other server 2",
+        "type": "other",
+        "code": "#FREEFIREXXXXXXXXXXXX0001"
+      }
+    ]
+  },
+  {
+    "name": "VKG Solara",
+    "image": "https://dl.dir.freefiremobile.com/common/web_event/ugcshare/images/map_base7.png",
+    "servers": [
+      {
+        "region": "🇮🇳 Indian server",
+        "type": "ind",
+        "code": "#FREEFIREAFE2EC0396664460D7B17DDF256FF1311920"
+      },
+      {
+        "region": "🌏 Other server 1",
+        "type": "other",
+        "code": "#FREEFIRE706A13D9532EBD9B6925E1F3F9C304D69423"
+      }
+    ]
+  }
+]
